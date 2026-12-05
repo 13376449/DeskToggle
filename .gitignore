@@ -1,0 +1,16 @@
+# 编译产物与中间文件（可执行文件通过 GitHub Releases 发布）
+*.exe
+*.o
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.log
+
+# IDE 与系统临时文件
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini

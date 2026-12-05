@@ -1,0 +1,42 @@
+#pragma code_page(65001)
+#include <winver.h>
+#include "resource.h"
+
+IDI_APP_VISIBLE  ICON "assets/icon_visible.ico"
+IDI_APP_HIDDEN   ICON "assets/icon_hidden.ico"
+IDI_APP_PAUSED   ICON "assets/icon_paused.ico"
+
+1 RT_MANIFEST "DeskToggle.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 2,0,0,0
+ PRODUCTVERSION 2,0,0,0
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName", "DeskToggle"
+            VALUE "FileDescription", "DeskToggle - Win11 桌面图标双击隐藏工具"
+            VALUE "FileVersion", "2.0.0.0"
+            VALUE "InternalName", "DeskToggle"
+            VALUE "LegalCopyright", "Copyright (C) 2026 DeskToggle"
+            VALUE "OriginalFilename", "DeskToggle.exe"
+            VALUE "ProductName", "DeskToggle"
+            VALUE "ProductVersion", "2.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END
